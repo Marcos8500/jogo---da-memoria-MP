@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Jogo da Memória</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="menu">
+  <h1>🧠 Jogo da Memória</h1>
+  <h3>Desenvolvido por Marcos Paulo 💻</h3>
+  <button onclick="iniciarJogo()">▶️ Jogar</button>
+</div>
+
+<div id="jogo" class="hidden">
+  <p>⏱️ Tempo: <span id="tempo">0</span>s</p>
+  <p>🎯 Tentativas: <span id="tentativas">0</span></p>
+
+  <button onclick="reiniciar()">🔄 Reiniciar</button>
+
+  <div id="tabuleiro"></div>
+
+  <div id="vitoria" class="hidden">
+    <h2>🎉 Você venceu!</h2>
+    <p id="recorde"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
